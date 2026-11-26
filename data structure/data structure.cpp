@@ -3,6 +3,12 @@
 
 using namespace std;
 
+struct Tree {
+	string name;
+
+
+};
+
 int main()
 {
 	//Структури данних
