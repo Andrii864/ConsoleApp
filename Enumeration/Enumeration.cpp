@@ -21,7 +21,7 @@ int main()
 {
 
     File my_file;
-    my_file.weight = 60, 7f;
+    my_file.weight = 60.7f;
     my_file.name = "text.txt";
     my_file.options = Options::open;
 }
