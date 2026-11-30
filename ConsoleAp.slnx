@@ -18,5 +18,6 @@
   <Project Path="Multi masiwe/Multi masiwe.vcxproj" Id="6076d96b-0b98-4957-9c75-094bb3a15b54" />
   <Project Path="overload function/overload function.vcxproj" Id="72697834-f5dc-4efc-b177-7ee00e45cf99" />
   <Project Path="Switch-case/Switch-case.vcxproj" Id="b53e8e6e-3344-4065-b753-53862f04b5b2" />
+  <Project Path="winemakers/winemakers.vcxproj" Id="63927fd6-c71b-4511-9d2d-4c1043385b96" />
   <Project Path="Working with the text/Working with the text.vcxproj" Id="2036390d-141e-49c8-a13b-a3e7501eb44a" />
 </Solution>
