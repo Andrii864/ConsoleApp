@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Built in functions/Built in functions.vcxproj" Id="bd852bce-9ed3-4bcf-957a-d97f7a3e06f5" />
   <Project Path="Calculator/Calculator.vcxproj" Id="bbbc27cb-5205-41fc-9efc-1666f0bc82d8" />
   <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="624ec964-9813-439c-9499-608d82e1ea74" />
   <Project Path="ConsoleApplication2/ConsoleApplication2.vcxproj" Id="21760132-6c60-4a50-9567-332a788670e8" />
