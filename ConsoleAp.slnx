@@ -7,6 +7,7 @@
   <Project Path="Calculator/Calculator.vcxproj" Id="bbbc27cb-5205-41fc-9efc-1666f0bc82d8" />
   <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="624ec964-9813-439c-9499-608d82e1ea74" />
   <Project Path="ConsoleApplication2/ConsoleApplication2.vcxproj" Id="21760132-6c60-4a50-9567-332a788670e8" />
+  <Project Path="Creating classes and objects/Creating classes and objects.vcxproj" Id="24dd64c0-7d3e-4e34-a7e4-28016759b82a" />
   <Project Path="data structure/data structure.vcxproj" Id="4abf8dc7-5eb1-4dd2-98dd-e74bd1b3306a" />
   <Project Path="Dunamic massiw/Dunamic massiw.vcxproj" Id="c83ddaf1-cb50-4ebe-9b5d-e025dc301a30" />
   <Project Path="Enumeration/Enumeration.vcxproj" Id="a40fb0ea-8bb1-42fe-a972-19d21428488c" />
