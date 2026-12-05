@@ -5,8 +5,10 @@ using namespace std;
 
 int main()
 {
-	//classes and objects
+	//класи 
 
 
+
+	return 0;
 }
 
