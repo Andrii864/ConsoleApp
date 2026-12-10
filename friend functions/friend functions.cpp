@@ -4,26 +4,35 @@
 
 using namespace std;
 
+class Car;
 class Person {
 private:
 	int age;
 	string name;
 public:
-	void info_car(Car &car, Person &person) {
-		cout << "Person name: " << person.name << ". Car name: " << car.name << endl;
-
+	Person(string name) {
+		this->name = name;
 	}
+
+	friend void info_car(Car& car, Person& person);
 };
 
 class Car {
 private:
-	int name;
+	string name;
 public: 
-	void info_car() {
-	    cout << "Person name: " << person.name << ". Car name: " << car.name << endl;
-
+	Car(string name) {
+		this->name = name;
 	}
+
+	friend void info_car(Car& car, Person& person);
 };
+
+void info_car(Car& car, Person& person) {
+	cout << "Person name: " << person.name << 
+		". Car name: " << car.name << endl;
+
+}
 
 int main()
 {
@@ -32,6 +41,9 @@ int main()
 
 
 	// функції друзі
+	Car bmv("BMW");
+	Person John("John");
+	info_car(bmv, John);
 
 
 	return 0;
