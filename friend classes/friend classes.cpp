@@ -3,7 +3,10 @@
 
 using namespace std;
 
-
+class info {
+private:
+	string password;
+};
 
 int main()
 {
