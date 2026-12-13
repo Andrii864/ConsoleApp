@@ -3,9 +3,17 @@
 
 using namespace std;
 
-class info {
+class Knight {
 private:
-	string password;
+	int health = 100;
+};
+
+class Boss {
+public:
+	void Damage(Knight& knight) {
+		knight.health -= 20;
+		cout << "Health of the Knight: " << knight.health << endl;
+	}
 };
 
 int main()
@@ -13,4 +21,5 @@ int main()
 	// friend classes
 
 
+	return 0;
 }
