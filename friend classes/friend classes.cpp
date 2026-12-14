@@ -14,6 +14,11 @@ public:
 		knight.health -= 20;
 		cout << "Health of the Knight: " << knight.health << endl;
 	}
+
+	void Heal(Knight& knight) {
+		knight.health += 10;
+		cout << "Health of the Knight: " << knight.health << endl;
+	}
 };
 
 int main()
