@@ -14,6 +14,15 @@ public:
     }
 };
 
+class Laptop : public Computer {
+private:
+    float weight;
+public:
+    Laptop(int diagonal, string os, float weight) : Computer(diagonal, os) {
+        this->weight = weight;
+    }
+};
+
 int main()
 {
     //Наслідування 
