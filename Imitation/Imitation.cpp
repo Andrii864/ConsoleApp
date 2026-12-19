@@ -14,6 +14,8 @@ public:
     }
 };
 
+
+
 class Laptop : public Computer {
 private:
     float weight;
@@ -27,5 +29,8 @@ int main()
 {
     //Наслідування 
 
+    Laptop mac(16, "Mac", 1.7f);
 
+
+    return 0;
 }
