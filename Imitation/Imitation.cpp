@@ -12,6 +12,10 @@ public:
         this->diagonal = diagonal;
         this->os = os;
     }
+
+    void get_data() {
+        cout << "OS: " << os << "Diagonal: " << diagonal << endl;
+    }
 };
 
 
